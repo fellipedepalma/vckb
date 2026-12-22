@@ -369,6 +369,7 @@ repositories, plus a small copy-paste protocol that works with any agent.
 npm test            # vitest
 npm run typecheck   # tsc --noEmit
 npm run build
+npm run test:e2e    # build + Playwright (first time: npx playwright install chromium)
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) (rules for AI agents working on this repo).
