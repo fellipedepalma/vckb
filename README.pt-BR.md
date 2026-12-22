@@ -359,6 +359,7 @@ deles, mais um pequeno protocolo de copiar e colar que funciona com qualquer age
 npm test            # vitest
 npm run typecheck   # tsc --noEmit
 npm run build
+npm run test:e2e    # build + Playwright (na primeira vez: npx playwright install chromium)
 ```
 
 Veja o [CONTRIBUTING.md](CONTRIBUTING.md) e o [AGENTS.md](AGENTS.md) (regras para agentes de IA que trabalham neste repositório).
